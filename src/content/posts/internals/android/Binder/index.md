@@ -41,7 +41,7 @@ Binder는 Android에서 프로세스 간에 데이터를 주고받거나 메서�
 
 대략 위와 같은 식으로 진행된다.  
 이를 통해 Android Binder의 통신 과정을 간단하게 살펴봤다.  
-아직 자세한 binder_transaction_data 구조 및 Binder Driver가 재구성하는 binder_transasction_data 등 안 쓴 부분 많기에 이는 나중에 다루도록 하겠다.  
+아직 자세한 binder_transaction_data 구조 및 Binder Driver가 재구성하는 binder_transasction_data 등 안 쓴 부분이 많기에 이는 나중에 다루도록 하겠다.  
 
 # References
 - https://jtm0609.tistory.com/297
