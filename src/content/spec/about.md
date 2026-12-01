@@ -45,7 +45,8 @@
 # Activity
 - 서울여대 정보보호영재교육원 11기 [2024.05 ~ 2024.11]
 - Whitehat School 3기 [2025.03 ~ 2025.09]
-- 31st Hacking Camp [2025.08]
+- 31st Hacking Camp [2025.08]s
 - SCA CTF [2025.10]
     - Lead Organizer
     - Challenge Author
+- Kitsuri Studios [2026.10 ~ present]
